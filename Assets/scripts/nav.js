@@ -85,10 +85,10 @@ document.write(`
 <a href="paint.html"><img src="images/misc/paint2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="pal.html"><img src="images/misc/pal2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="phantom.html"><img src="images/misc/poto2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<br>
 <a href="piaf.html"><img src="images/misc/piaf2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="pippin.html"><img src="images/misc/pippin2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="porgy.html"><img src="images/misc/porgy2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<br>
 <a href="priscilla.html"><img src="images/misc/priscilla2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="promises.html"><img src="images/misc/promises2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="rebecca.html"><img src="images/misc/rebecca2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
@@ -113,7 +113,6 @@ document.write(`
 <a href="theyreplaying.html"><img src="images/misc/playing2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="tommy.html"><img src="images/misc/tommy2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="war.html"><img src="images/misc/war2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<br>
 <a href="wewill.html"><img src="images/misc/wewill2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="west.html"><img src="images/misc/west2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="wicked.html"><img src="images/misc/wicked2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
