@@ -62,7 +62,7 @@ document.write(`
 <a href="kismet.html"><img src="images/misc/kismet2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="kissmekate.html"><img src="images/misc/kate2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="kiss.html"><img src="images/misc/kiss2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<a href="littlenightmusic.html"><img src="images/misc/almn2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="littlenightmusic.html"><img src="images/misc/alnm2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="littleshop.html"><img src="images/misc/shop2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="lnd.html"><img src="images/misc/lnd2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="mame.html"><img src="images/misc/mame2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
@@ -168,7 +168,7 @@ document.write(`
 <a href="jekyllboots.html"><img src="images/misc/jekyll2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="jcsboots.html"><img src="images/misc/jcs2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="josephboots.html"><img src="images/misc/joseph2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<a href="littlenightmusicboots.html"><img src="images/misc/almn2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="littlenightmusicboots.html"><img src="images/misc/alnm2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="lndboots.html"><img src="images/misc/lnd2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="mammaboots.html"><img src="images/misc/mamma2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="manolmboots.html"><img src="images/misc/molm2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
