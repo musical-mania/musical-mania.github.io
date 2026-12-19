@@ -6,7 +6,8 @@
     font-weight: normal;
     src: local('Quicksand'), url('Quicksand.woff') format('woff');
     }
-body   {
+body {
+  padding-right: 17px;
   font-family: Quicksand;
   font-size: 12pt;
   color: #000000;
