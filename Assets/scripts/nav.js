@@ -7,13 +7,17 @@ document.write(`
 <div class="subnav">
 <a href="javascript:void(0)" class="dropbtn">Álbumes del elenco<br>Cast Albums</a>
 <div class="subnav-content">
-<center><a href="agguigni.html"><img src="images/misc/agguigni2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<center><a href="42ndstreet.html"><img src="images/misc/42nd2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="agguigni.html"><img src="images/misc/agguigni2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="aida.html"><img src="images/misc/aida2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="anastasia.html"><img src="images/misc/anastasia2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="annie.html"><img src="images/misc/annie2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="annieget.html"><img src="images/misc/agyg2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="aspects.html"><img src="images/misc/aspects2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="anything.html"><img src="images/misc/anything2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="avenue.html"><img src="images/misc/avenue2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="barnum.html"><img src="images/misc/barnum2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="beautifulgane.html"><img src="images/misc/beautiful2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="blood.html"><img src="images/misc/blood2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="boyfriend.html"><img src="images/misc/boy2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="byebyebirdie.html"><img src="images/misc/birdie2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
@@ -22,14 +26,18 @@ document.write(`
 <a href="cage.html"><img src="images/misc/cage2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="camelot.html"><img src="images/misc/camelot2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="cancan.html"><img src="images/misc/cancan2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="candide.html"><img src="images/misc/candide2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="carousel.html"><img src="images/misc/carousel2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="cats.html"><img src="images/misc/cats2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="chess.html"><img src="images/misc/chess2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="chicago.html"><img src="images/misc/chicago2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="chittychitty.html"><img src="images/misc/chitty2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="chorus.html"><img src="images/misc/chorus2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="company.html"><img src="images/misc/company2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="evan.html"><img src="images/misc/evan2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="december.html"><img src="images/misc/december2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="doctordolittle.html"><img src="images/misc/dolittle2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="dracula.html"><img src="images/misc/dracula2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="dream.html"><img src="images/misc/dream2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="dreigroschen.html"><img src="images/misc/3penny2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="elisabeth.html"><img src="images/misc/sisi2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
@@ -43,6 +51,7 @@ document.write(`
 <a href="forbidden.html"><img src="images/misc/forbid2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="funnygirl.html"><img src="images/misc/funny2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="funnything.html"><img src="images/misc/forum2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="gigi.html"><img src="images/misc/gigi2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="godspell.html"><img src="images/misc/godspell2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="grease.html"><img src="images/misc/grease2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="guys.html"><img src="images/misc/guys2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
@@ -50,7 +59,8 @@ document.write(`
 <a href="hair.html"><img src="images/misc/hair2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="hairspray.html"><img src="images/misc/hairspray2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="hamilton.html"><img src="images/misc/hamilton2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<a href="hedwig.html"><img src="images/misc/hedwig2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="hedwig.html"><img src="images/misc/hedwig2.png" height="30px"></a>
+<br>
 <a href="hellodolly.html"><img src="images/misc/dolly2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="howtosucceed.html"><img src="images/misc/business2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="intothewoods.html"><img src="images/misc/woods2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
@@ -59,6 +69,7 @@ document.write(`
 <a href="jcs.html"><img src="images/misc/jcs2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="joseph.html"><img src="images/misc/joseph2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="king.html"><img src="images/misc/king2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="kinkyboots.html"><img src="images/misc/kinky2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="kismet.html"><img src="images/misc/kismet2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="kissmekate.html"><img src="images/misc/kate2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="kiss.html"><img src="images/misc/kiss2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
@@ -82,23 +93,34 @@ document.write(`
 <a href="oklahoma.html"><img src="images/misc/oklahoma2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="oliver.html"><img src="images/misc/oliver2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="town.html"><img src="images/misc/town2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="pajamagame.html"><img src="images/misc/pajama2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="paint.html"><img src="images/misc/paint2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="pal.html"><img src="images/misc/pal2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<a href="phantom.html"><img src="images/misc/poto2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="peterpan.html"><img src="images/misc/pan2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="phantom.html"><img src="images/misc/phantom2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="phantomopera.html"><img src="images/misc/poto2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="piaf.html"><img src="images/misc/piaf2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="pippin.html"><img src="images/misc/pippin2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="porgy.html"><img src="images/misc/porgy2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<br>
+<a href="princeofegypt.html"><img src="images/misc/egypt2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="priscilla.html"><img src="images/misc/priscilla2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="producers.html"><img src="images/misc/producers2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="promises.html"><img src="images/misc/promises2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="rebecca.html"><img src="images/misc/rebecca2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="rent.html"><img src="images/misc/rent2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="rocky.html"><img src="images/misc/rocky2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="romeo.html"><img src="images/misc/romeo2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="rudolf.html"><img src="images/misc/rudolf2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="saladdays.html"><img src="images/misc/salad2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="saturdaynight.html"><img src="images/misc/saturday2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="scarletpimpernell.html"><img src="images/misc/scarlet2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="she.html"><img src="images/misc/she2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="showboat.html"><img src="images/misc/boat2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="siebe.html"><img src="images/misc/siebe2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="singingintherain.html"><img src="images/misc/rain2.png" height="30px"></a>
+<br>
 <a href="sister.html"><img src="images/misc/sister2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="six.html"><img src="images/misc/six2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="song.html"><img src="images/misc/song2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="som.html"><img src="images/misc/som2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="southpacific.html"><img src="images/misc/pacific2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
@@ -112,14 +134,17 @@ document.write(`
 <a href="tanz.html"><img src="images/misc/tanz2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="theyreplaying.html"><img src="images/misc/playing2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="tommy.html"><img src="images/misc/tommy2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="waitress.html"><img src="images/misc/waitress2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="war.html"><img src="images/misc/war2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="wewill.html"><img src="images/misc/wewill2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="west.html"><img src="images/misc/west2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="wicked.html"><img src="images/misc/wicked2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="wiz.html"><img src="images/misc/wiz2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="wizard.html"><img src="images/misc/wizard2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="wonderfultown.html"><img src="images/misc/wonderful2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="yagmcb.html"><img src="images/misc/yagmcb2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<a href="mcoll.html"><img src="images/misc/mcoll2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mcoll.html"><img src="images/misc/mcoll2.png" height="30px"></a>&nbsp;&nbsp;
+<br>
 <a href="Cast Albums 0.html">#</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="Cast Albums A.html">A</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="Cast Albums B.html">B</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -173,11 +198,11 @@ document.write(`
 <a href="mammaboots.html"><img src="images/misc/mamma2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="manolmboots.html"><img src="images/misc/molm2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="lesmisboots.html"><img src="images/misc/lesmis2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<a href="misssaigonboots.html"><img src="images/misc/saigon2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="misssaigonboots.html"><img src="images/misc/saigon2.png" height="30px"></a>
 <br>
 <a href="myfairladyboots.html"><img src="images/misc/mfl2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="notredameboots.html"><img src="images/misc/nddp2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<a href="phantomboots.html"><img src="images/misc/poto2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="phantomoperaboots.html"><img src="images/misc/poto2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="priscillaboots.html"><img src="images/misc/priscilla2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="rebeccaboots.html"><img src="images/misc/rebecca2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="rent.html"><img src="images/misc/rent2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
@@ -198,10 +223,11 @@ document.write(`
 
 <li><a href="demo.html">Grabaciones Demo<br>Demo Recordings</a></li>
 
-<li><a href="soundtracks.html">Bandas Sonoras<br>Soundtracks</a></li>
-
 <li><a href="backing.html">Pistas de acompañamiento<br>Backing Tracks</a></li>
 
+<li><a href="vocalists.html">Artistas de Teatro<br>Theatre Artists</a></li>
+
+<li><a href="compilations.html">Compilaciónes<br>Compilations</a></li>
 
 <li class="dropdown">
 <a href="javascript:void(0)" class="dropbtn"><img src="images/misc/disney.png" height="20px"></a>
@@ -209,16 +235,6 @@ document.write(`
 <a href="disneymovie.html">Bandas Sonoras<br>Soundtracks</a>
 <a href="disneycast.html">Álbumes del elenco<br>Cast Albums</a>
 <a href="disneycomp.html">Compilaciónes<br>Compilations</a>
-</div>
-</li>
-
-<li class="dropdown">
-<a href="javascript:void(0)" class="dropbtn">Audio relacionado<br>Related Audio</a>
-<div class="dropdown-content">
-
-
-<a href="vocalists.html">Artistas de Teatro<br>Theatre Artists</a>
-<a href="compilations.html">Compilaciónes<br>Compilations</a>
 </div>
 </li>
 
@@ -251,7 +267,7 @@ document.write(`
 <a href="manolmvid.html"><img src="images/misc/molm2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="lesmisvid.html"><img src="images/misc/lesmis2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="misssaigonvid.html"><img src="images/misc/saigon2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
-<a href="phantomvid.html"><img src="images/misc/poto2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
+<a href="phantomoperavid.html"><img src="images/misc/poto2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="rebeccavid.html"><img src="images/misc/rebecca2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="starlightvid.html"><img src="images/misc/starlight2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
 <a href="sunsetvid.html"><img src="images/misc/sunset2.png" height="30px"></a>&nbsp;&nbsp;&nbsp;
